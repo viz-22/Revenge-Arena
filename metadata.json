@@ -1,0 +1,6 @@
+{
+  "name": "Rajani's Revenge Arena",
+  "description": "A retro-neon 2D arcade boxing game starring Rajani against DK and SK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
